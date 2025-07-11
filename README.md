@@ -70,6 +70,10 @@ This is a repo contributed by community with awesome resources for [Apache EChar
 
 - 🇨🇳 [ECharts 基础教程](http://study.163.com/course/introduction/1016007.htm) @kener
 
+## MCP Server
+
+- [mcp-echarts](https://github.com/hustcc/mcp-echarts) @hustcc - Generate visual charts using echarts with AI MCP dynamically. Using for chart generation and data analysis.
+
 ## Extensions
 
 - 🇨🇳 [arcgis-echarts3](https://github.com/wandergis/arcgis-echarts3) - A plugin for ArcGIS JS API to load Apache ECharts 3 map and Make big data visualization easier.
@@ -88,7 +92,6 @@ This is a repo contributed by community with awesome resources for [Apache EChar
 - [echarts-extension-gmap](https://github.com/plainheart/echarts-extension-gmap) - A [Google Map](https://www.google.com/maps) extension for Apache ECharts.
 
 ## Frameworks
-
 
 ### Angular Component
 
