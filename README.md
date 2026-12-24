@@ -112,6 +112,7 @@ This is a repo contributed by community with awesome resources for [Apache EChar
 ### React Component
 
 - [echarts-for-react](https://github.com/hustcc/echarts-for-react) @hustcc - Apache ECharts components for React wrapper.
+- [FlashBoard ResultSwitch](https://github.com/NexusFox88/FlashBoard/blob/main/examples/next-postgres/app/ResultSwitch.jsx) @NexusFox88 - React component that switches between an ECharts SVG bar chart and an HTML table using the same rows.
 - 🇨🇳 [react-echarts](https://github.com/somonus/react-echarts) @somonus
 - [react-echarts-v3](https://github.com/xlsdg/react-echarts-v3) @xlsdg - React component wrap for Apache ECharts (v3.x).
 - 🇨🇳 [re-echarts](https://github.com/liekkas/re-echarts) @liekkas
